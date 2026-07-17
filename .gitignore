@@ -1,0 +1,15 @@
+# データはライセンス上リポジトリに含めない
+data/raw/*
+data/processed/*
+data/external/*
+reports/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+!reports/.gitkeep
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
