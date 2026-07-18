@@ -43,7 +43,7 @@
 ## セットアップと実行
 
 ```bash
-git clone https://github.com/<your-account>/divvy-rebalancing-analysis.git
+git clone https://github.com/7-taisei/divvy-rebalancing-analysis.git
 cd divvy-rebalancing-analysis
 pip install -r requirements.txt
 
