@@ -32,7 +32,7 @@ from src.config import (
 )
 from src.models.rebalancing_opt import haversine_km
 
-MAX_ARC_KM = 5.0  # この距離を超える駅ペアは輸送アークを張らない（問題サイズ制御）
+MAX_ARC_KM = 10.0  # この距離を超える駅ペアは輸送アークを張らない（問題サイズ制御）
 SLACK_PENALTY = 1e4
 
 
